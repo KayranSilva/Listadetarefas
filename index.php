@@ -16,6 +16,6 @@ switch ($acao) {
         break;
 
     default:
-        echo "Página inicial";
+        require 'views/home.php';  // Alterado para incluir a view HTML
         break;
 }
