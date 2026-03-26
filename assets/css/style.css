@@ -5,9 +5,8 @@
 }
 
 body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
 }
 
 .container {
@@ -23,21 +22,15 @@ body {
     background-color: #ffffff;
     width: 100%;
     max-width: 500px;
-    padding: 40px 30px;
-    border-radius: 16px;
-    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
-}
-
-.card-home {
-    text-align: center;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 }
 
 h1 {
     text-align: center;
     margin-bottom: 10px;
-    color: #333;
-    font-size: 28px;
-    font-weight: 700;
+    color: #222;
 }
 
 .subtitulo {
@@ -47,39 +40,24 @@ h1 {
     font-size: 14px;
 }
 
-.subtitulo-home {
-    font-size: 16px;
-    color: #888;
-    margin-bottom: 40px;
-}
-
 form {
     display: flex;
     flex-direction: column;
 }
 
 label {
-    margin-bottom: 8px;
-    font-weight: 600;
+    margin-bottom: 6px;
+    font-weight: bold;
     color: #333;
-    font-size: 14px;
 }
 
 input,
 textarea {
     margin-bottom: 18px;
-    padding: 12px 14px;
-    border: 2px solid #e0e0e0;
+    padding: 12px;
+    border: 1px solid #ccc;
     border-radius: 8px;
     font-size: 14px;
-    font-family: inherit;
-    transition: border-color 0.3s ease;
-}
-
-input:focus,
-textarea:focus {
-    outline: none;
-    border-color: #667eea;
 }
 
 textarea {
@@ -87,238 +65,16 @@ textarea {
     resize: vertical;
 }
 
-button, .botao {
-    padding: 12px 20px;
+button {
+    background-color: #2d89ef;
+    color: white;
+    border: none;
+    padding: 12px;
     border-radius: 8px;
     font-size: 15px;
     cursor: pointer;
-    font-weight: 600;
-    border: none;
-    text-decoration: none;
-    display: inline-block;
-    text-align: center;
-    transition: all 0.3s ease;
 }
 
-button[type="submit"] {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
-    margin-top: 10px;
-}
-
-button[type="submit"]:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
-}
-
-button[type="submit"]:active {
-    transform: translateY(0);
-}
-
-/* Botões de navegação */
-.menu-principal {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.botao {
-    padding: 14px 24px;
-    border-radius: 8px;
-    font-size: 16px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: all 0.3s ease;
-}
-
-.botao-primario {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
-}
-
-.botao-primario:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
-}
-
-.botao-secundario {
-    background-color: #f0f0f0;
-    color: #333;
-    border: 2px solid #e0e0e0;
-}
-
-.botao-secundario:hover {
-    background-color: #e8e8e8;
-    border-color: #667eea;
-}
-
-.botao-novo {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    color: white;
-}
-
-.botao-novo:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
-}
-
-.botao-home {
-    background-color: #f0f0f0;
-    color: #333;
-    border: 2px solid #e0e0e0;
-}
-
-.botao-home:hover {
-    background-color: #e8e8e8;
-}
-
-/* Botões de navegação no topo das paginas */
-.botoes-nav {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 25px;
-    flex-wrap: wrap;
-}
-
-.botoes-nav .botao {
-    flex: 1;
-    min-width: 150px;
-    padding: 10px 15px;
-    font-size: 13px;
-}
-
-/* Mensagens */
-.mensagem-sucesso {
-    background-color: #d4edda;
-    color: #155724;
-    padding: 12px 16px;
-    border-radius: 8px;
-    margin-bottom: 20px;
-    border: 1px solid #c3e6cb;
-    font-weight: 500;
-}
-
-.mensagem-erro {
-    background-color: #f8d7da;
-    color: #721c24;
-    padding: 12px 16px;
-    border-radius: 8px;
-    margin-bottom: 20px;
-    border: 1px solid #f5c6cb;
-    font-weight: 500;
-}
-
-/* Listagem de tarefas */
-.tarefas-lista {
-    margin-top: 20px;
-}
-
-.tarefa-item {
-    background-color: #f8f9fa;
-    border-left: 4px solid #667eea;
-    padding: 16px;
-    margin-bottom: 15px;
-    border-radius: 8px;
-    transition: all 0.3s ease;
-}
-
-.tarefa-item:hover {
-    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
-    transform: translateX(4px);
-}
-
-.tarefa-titulo {
-    display: flex;
-    justify-content: space-between;
-    align-items: flex-start;
-    margin-bottom: 10px;
-}
-
-.tarefa-titulo h3 {
-    color: #333;
-    font-size: 16px;
-    flex: 1;
-}
-
-.status {
-    background-color: #ffc107;
-    color: #333;
-    padding: 4px 10px;
-    border-radius: 20px;
-    font-size: 11px;
-    font-weight: 600;
-    white-space: nowrap;
-    margin-left: 10px;
-}
-
-.tarefa-descricao {
-    color: #666;
-    font-size: 13px;
-    margin-bottom: 8px;
-    line-height: 1.5;
-}
-
-.tarefa-prazo {
-    color: #888;
-    font-size: 12px;
-    margin: 0 0 12px 0;
-}
-
-.tarefa-acoes {
-    display: flex;
-    gap: 10px;
-    margin-top: 12px;
-    padding-top: 12px;
-    border-top: 1px solid #e0e0e0;
-}
-
-.botao-acao {
-    flex: 1;
-    padding: 8px 12px;
-    border-radius: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    text-decoration: none;
-    border: none;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.botao-editar {
-    background-color: #e7f3ff;
-    color: #0066cc;
-    border: 1px solid #b3d9ff;
-}
-
-.botao-editar:hover {
-    background-color: #cce5ff;
-    border-color: #0066cc;
-    transform: translateY(-1px);
-}
-
-.botao-deletar {
-    background-color: #ffe7e7;
-    color: #cc0000;
-    border: 1px solid #ffb3b3;
-}
-
-.botao-deletar:hover {
-    background-color: #ffcccc;
-    border-color: #cc0000;
-    transform: translateY(-1px);
-}
-
-/* Estado vazio */
-.vazio {
-    text-align: center;
-    padding: 40px 20px;
-    color: #999;
-}
-
-.vazio p {
-    font-size: 16px;
-    margin-bottom: 20px;
+button:hover {
+    background-color: #1f6fd1;
 }

@@ -15,23 +15,7 @@ switch ($acao) {
         $controller->salvar();
         break;
 
-    case 'listar':
-        $controller->listar();
-        break;
-
-    case 'editar':
-        $controller->editar();
-        break;
-
-    case 'atualizar':
-        $controller->atualizar();
-        break;
-
-    case 'deletar':
-        $controller->deletar();
-        break;
-
     default:
-        require 'views/home.php';
+        echo "Página inicial";
         break;
 }
